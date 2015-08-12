@@ -5,12 +5,12 @@ Homolog objects are the base object for this lightweight phylogenetics package. 
 An example homolog object might look like this:
 
 ```python
-{
-    "id": "XX00000000", 
-    "species":"S100A5",
-    "organism:"human",
-    "length":180,
-    "sequence": "ASKFAFELGSKADGKASEKA...",
+homolog = {
+    "id" : "XX00000000", 
+    "species" : "S100A5",
+    "organism" : "human",
+    "length" : 180,
+    "sequence" : "ASKFAFELGSKADGKASEKA...",
     .
     .
     .
