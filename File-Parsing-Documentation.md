@@ -43,7 +43,9 @@ XML formated, with details for writing a fasta file. This is the output when que
 
 **Parsing Method**
 
-`parse_blast_fasta(filename)`
+```python
+>>> parse_blast_fasta(filename)
+```
 
 Returns a python list of dictionaries with all XML tags as keys and data as values. 
 
@@ -129,6 +131,8 @@ XML formatted sequence data from BLAST hits. This is the returned format when BL
 
 **Parsing Method** 
 
-`parse_blast_XML(filename,tag_list=("Hit_def","Hit_id"))`
+```python
+>>> parse_blast_XML(filename,tag_list=("Hit_def","Hit_id"))
+```
 
 Parses the hit list from BLASTing results. `tag_list` can include any keys XML tags found in a hit.
