@@ -5,17 +5,28 @@ Homolog objects are the base object for this lightweight phylogenetics package. 
 An metadata inside a homolog (__dict__ attribute) might look might look like this:
 
 ```python
-homolog.__dict__ = {
+>>> print(homolog.__dict__)
+
+{
     "id" : "XX00000000", 
     "species" : "S100A5",
     "organism" : "human",
     "length" : 180,
     "sequence" : "ASKFAFELGSKADGKASEKA...",
-    "latest_align": "----ASK---F-AFELG--SKA---DGKASEK-A---...",
-    "align_1: "--------------ASK-------F-AFELG-----SKA--DFLASEK--A--...",
+    "latest_align" : "----ASK---F-AFELG--SKA---DGKASEK-A---...",
+    "align_1" : "--------------ASK-------F-AFELG-----SKA--DFLASEK--A--...",
     
     .
     .
     .
 }
+
+>>> homolog.fasta()
+
+>XX00000000
+ASKFAFELGSKADGKASEKA...
+
+
+>>> homolog.write("homolog.fasta", format="fasta")  # writes to file "homolog.fasta"
 ```
+
