@@ -12,11 +12,13 @@ It's important that the following executables are callable from any location for
 4. `phyml`
 
 
-### NCBI-BLAST+ application
+### NCBI-BLAST+ application and BLAST legacy code.
 
-The NCBI-BLAST application is used to BLAST remote NCBI servers and local databases. Install this application by downloading the latest release for your machine [here](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/). Download and unpack.
+The NCBI-BLAST+ application is used to BLAST remote NCBI servers and local databases. Install this application by downloading the latest release for your machine [here](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/). Download and unpack.
 
-Export the path to the application's executable directory. 
+For parts of this package, you may also need the NCBI legacy code (particularly for clustering with CDHIT under a threshold of 0.4). You can download the code [here.](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/LATEST/)
+
+Export the path of both these software packages. 
 
 ### Cdhit
 
@@ -27,6 +29,8 @@ TO install CDHIT, clone the repo [here](https://github.com/weizhongli/cdhit) and
 Export the path of to this installation in your `bashrc` file.  
 
 Sometimes the default executable to run is `cd-hit` rather than `cdhit`. You may need to change this by changing the name of this executable to `cdhit`.
+
+Also, for `cdhit` runs with thresholds < 0.4, you must also export the path to `psi-cd-hit.pl`. This is buried in `cdhit`. This should just include an extra directory, `psi-cd-hit`. 
 
 ### MSAProbs
 
