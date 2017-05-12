@@ -10,6 +10,7 @@ It's important that the following executables are callable from any location for
 2. `cdhit`
 3. `msaprobs`
 4. `phyml`
+5. `paml` (contains codeml and baseml)
 
 
 ### NCBI-BLAST+ application and BLAST legacy code.
@@ -43,3 +44,7 @@ Export the path to the MSAProbs executable to your `bashrc`.
 Get the latest, stable release from [here](https://github.com/stephaneguindon/phyml-downloads/releases). Download, unpack, and install Phyml. 
 
 Export path to the `src` file in `bashrc` file. 
+
+### PAML
+
+Download the tarballed file [here](http://abacus.gene.ucl.ac.uk/software/paml.html#download) and follow the installation instructions for your operating system.  You can also `sudo apt install paml`.
